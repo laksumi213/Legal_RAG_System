@@ -1,0 +1,12 @@
+{
+  "A銀行_残高証明依頼書.pdf": {
+    "heir_name": {"page": 0, "x": 150, "y": 230, "size": 11},
+    "decedent_name": {"page": 0, "x": 150, "y": 300, "size": 11},
+    "address": {"page": 0, "x": 150, "y": 250, "size": 10}
+  },
+  "mizuho_zandakasyoumei.pdf": {
+    "heir_name": {"page": 0, "x": 150, "y": 230, "size": 11},
+    "decedent_name": {"page": 0, "x": 150, "y": 300, "size": 11},
+    "address": {"page": 0, "x": 150, "y": 250, "size": 10}
+  }
+}

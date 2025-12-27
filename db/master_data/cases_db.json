@@ -1,0 +1,14 @@
+{
+  "1001": {
+    "heir_name": "テスト 太郎",
+    "decedent_name": "テスト 次郎",
+    "address": "東京都千代田区1-1-1",
+    "kintone_record_id": "1001"
+  },
+  "1002": {
+    "heir_name": "相続 花子",
+    "decedent_name": "被相続 一郎",
+    "address": "大阪府大阪市北区2-2-2",
+    "kintone_record_id": "1002"
+  }
+}

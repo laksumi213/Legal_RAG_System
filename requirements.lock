@@ -10,3 +10,466 @@
 #   universal: false
 
 -e file:.
+aiohappyeyeballs==2.6.1
+    # via aiohttp
+aiohttp==3.13.2
+    # via langchain-community
+aiosignal==1.4.0
+    # via aiohttp
+altair==6.0.0
+    # via streamlit
+annotated-types==0.7.0
+    # via pydantic
+anyio==4.12.0
+    # via google-genai
+    # via httpx
+    # via watchfiles
+attrs==25.4.0
+    # via aiohttp
+    # via jsonschema
+    # via referencing
+backoff==2.2.1
+    # via posthog
+bcrypt==5.0.0
+    # via chromadb
+blinker==1.9.0
+    # via streamlit
+build==1.3.0
+    # via chromadb
+cachetools==6.2.4
+    # via google-auth
+    # via streamlit
+certifi==2025.11.12
+    # via httpcore
+    # via httpx
+    # via kubernetes
+    # via requests
+charset-normalizer==3.4.4
+    # via requests
+chromadb==1.4.0
+    # via langchain-chroma
+click==8.3.1
+    # via streamlit
+    # via typer
+    # via uvicorn
+coloredlogs==15.0.1
+    # via onnxruntime
+dataclasses-json==0.6.7
+    # via langchain-community
+distro==1.9.0
+    # via google-genai
+    # via posthog
+durationpy==0.10
+    # via kubernetes
+filelock==3.20.1
+    # via huggingface-hub
+    # via torch
+    # via transformers
+filetype==1.2.0
+    # via langchain-google-genai
+flatbuffers==25.12.19
+    # via onnxruntime
+frozenlist==1.8.0
+    # via aiohttp
+    # via aiosignal
+fsspec==2025.12.0
+    # via huggingface-hub
+    # via torch
+gitdb==4.0.12
+    # via gitpython
+gitpython==3.1.45
+    # via streamlit
+google-auth==2.45.0
+    # via google-genai
+    # via kubernetes
+google-genai==1.56.0
+    # via langchain-google-genai
+googleapis-common-protos==1.72.0
+    # via opentelemetry-exporter-otlp-proto-grpc
+greenlet==3.3.0
+    # via sqlalchemy
+grpcio==1.76.0
+    # via chromadb
+    # via opentelemetry-exporter-otlp-proto-grpc
+h11==0.16.0
+    # via httpcore
+    # via uvicorn
+hf-xet==1.2.0
+    # via huggingface-hub
+httpcore==1.0.9
+    # via httpx
+httptools==0.7.1
+    # via uvicorn
+httpx==0.28.1
+    # via chromadb
+    # via google-genai
+    # via langgraph-sdk
+    # via langsmith
+    # via ollama
+httpx-sse==0.4.3
+    # via langchain-community
+huggingface-hub==0.36.0
+    # via langchain-huggingface
+    # via sentence-transformers
+    # via tokenizers
+    # via transformers
+humanfriendly==10.0
+    # via coloredlogs
+idna==3.11
+    # via anyio
+    # via httpx
+    # via requests
+    # via yarl
+importlib-metadata==8.7.1
+    # via opentelemetry-api
+importlib-resources==6.5.2
+    # via chromadb
+jinja2==3.1.6
+    # via altair
+    # via pydeck
+    # via torch
+joblib==1.5.3
+    # via scikit-learn
+jsonpatch==1.33
+    # via langchain-core
+jsonpointer==3.0.0
+    # via jsonpatch
+jsonschema==4.25.1
+    # via altair
+    # via chromadb
+jsonschema-specifications==2025.9.1
+    # via jsonschema
+kubernetes==33.1.0
+    # via chromadb
+langchain==1.2.0
+    # via legal-rag-system
+langchain-chroma==1.1.0
+    # via legal-rag-system
+langchain-classic==1.0.1
+    # via langchain-community
+langchain-community==0.4.1
+    # via legal-rag-system
+langchain-core==1.2.5
+    # via langchain
+    # via langchain-chroma
+    # via langchain-classic
+    # via langchain-community
+    # via langchain-google-genai
+    # via langchain-huggingface
+    # via langchain-ollama
+    # via langchain-text-splitters
+    # via langgraph
+    # via langgraph-checkpoint
+    # via langgraph-prebuilt
+langchain-google-genai==4.1.2
+    # via legal-rag-system
+langchain-huggingface==1.2.0
+    # via legal-rag-system
+langchain-ollama==1.0.1
+    # via legal-rag-system
+langchain-text-splitters==1.1.0
+    # via langchain-classic
+    # via legal-rag-system
+langgraph==1.0.5
+    # via langchain
+langgraph-checkpoint==3.0.1
+    # via langgraph
+    # via langgraph-prebuilt
+langgraph-prebuilt==1.0.5
+    # via langgraph
+langgraph-sdk==0.3.1
+    # via langgraph
+langsmith==0.5.1
+    # via langchain-classic
+    # via langchain-community
+    # via langchain-core
+markdown-it-py==4.0.0
+    # via rich
+markupsafe==3.0.3
+    # via jinja2
+marshmallow==3.26.2
+    # via dataclasses-json
+mdurl==0.1.2
+    # via markdown-it-py
+mmh3==5.2.0
+    # via chromadb
+mpmath==1.3.0
+    # via sympy
+multidict==6.7.0
+    # via aiohttp
+    # via yarl
+mypy-extensions==1.1.0
+    # via typing-inspect
+narwhals==2.14.0
+    # via altair
+networkx==3.6.1
+    # via torch
+numpy==1.26.4
+    # via chromadb
+    # via langchain-chroma
+    # via langchain-community
+    # via legal-rag-system
+    # via onnxruntime
+    # via pandas
+    # via pydeck
+    # via scikit-learn
+    # via scipy
+    # via streamlit
+    # via transformers
+oauthlib==3.3.1
+    # via kubernetes
+    # via requests-oauthlib
+ollama==0.6.1
+    # via langchain-ollama
+onnxruntime==1.23.2
+    # via chromadb
+opentelemetry-api==1.39.1
+    # via chromadb
+    # via opentelemetry-exporter-otlp-proto-grpc
+    # via opentelemetry-sdk
+    # via opentelemetry-semantic-conventions
+opentelemetry-exporter-otlp-proto-common==1.39.1
+    # via opentelemetry-exporter-otlp-proto-grpc
+opentelemetry-exporter-otlp-proto-grpc==1.39.1
+    # via chromadb
+opentelemetry-proto==1.39.1
+    # via opentelemetry-exporter-otlp-proto-common
+    # via opentelemetry-exporter-otlp-proto-grpc
+opentelemetry-sdk==1.39.1
+    # via chromadb
+    # via opentelemetry-exporter-otlp-proto-grpc
+opentelemetry-semantic-conventions==0.60b1
+    # via opentelemetry-sdk
+orjson==3.11.5
+    # via chromadb
+    # via langgraph-sdk
+    # via langsmith
+ormsgpack==1.12.1
+    # via langgraph-checkpoint
+overrides==7.7.0
+    # via chromadb
+packaging==25.0
+    # via altair
+    # via build
+    # via huggingface-hub
+    # via langchain-core
+    # via langsmith
+    # via marshmallow
+    # via onnxruntime
+    # via streamlit
+    # via transformers
+pandas==2.3.3
+    # via streamlit
+pdf2image==1.17.0
+    # via legal-rag-system
+pillow==12.0.0
+    # via pdf2image
+    # via streamlit
+posthog==5.4.0
+    # via chromadb
+propcache==0.4.1
+    # via aiohttp
+    # via yarl
+protobuf==6.33.2
+    # via googleapis-common-protos
+    # via onnxruntime
+    # via opentelemetry-proto
+    # via streamlit
+pyarrow==22.0.0
+    # via streamlit
+pyasn1==0.6.1
+    # via pyasn1-modules
+    # via rsa
+pyasn1-modules==0.4.2
+    # via google-auth
+pybase64==1.4.3
+    # via chromadb
+pydantic==2.12.5
+    # via chromadb
+    # via google-genai
+    # via langchain
+    # via langchain-classic
+    # via langchain-core
+    # via langchain-google-genai
+    # via langgraph
+    # via langsmith
+    # via ollama
+    # via pydantic-settings
+pydantic-core==2.41.5
+    # via pydantic
+pydantic-settings==2.12.0
+    # via langchain-community
+pydeck==0.9.1
+    # via streamlit
+pygments==2.19.2
+    # via rich
+pymupdf==1.26.7
+    # via legal-rag-system
+pypdf==6.5.0
+    # via legal-rag-system
+pyperclip==1.11.0
+    # via legal-rag-system
+pypika==0.48.9
+    # via chromadb
+pyproject-hooks==1.2.0
+    # via build
+python-dateutil==2.9.0.post0
+    # via kubernetes
+    # via pandas
+    # via posthog
+python-dotenv==1.2.1
+    # via pydantic-settings
+    # via uvicorn
+pytz==2025.2
+    # via pandas
+pyyaml==6.0.3
+    # via chromadb
+    # via huggingface-hub
+    # via kubernetes
+    # via langchain-classic
+    # via langchain-community
+    # via langchain-core
+    # via transformers
+    # via uvicorn
+referencing==0.37.0
+    # via jsonschema
+    # via jsonschema-specifications
+regex==2025.11.3
+    # via transformers
+requests==2.32.5
+    # via google-auth
+    # via google-genai
+    # via huggingface-hub
+    # via kubernetes
+    # via langchain-classic
+    # via langchain-community
+    # via langsmith
+    # via posthog
+    # via requests-oauthlib
+    # via requests-toolbelt
+    # via streamlit
+    # via transformers
+requests-oauthlib==2.0.0
+    # via kubernetes
+requests-toolbelt==1.0.0
+    # via langsmith
+rich==14.2.0
+    # via chromadb
+    # via typer
+rpds-py==0.30.0
+    # via jsonschema
+    # via referencing
+rsa==4.9.1
+    # via google-auth
+safetensors==0.7.0
+    # via transformers
+scikit-learn==1.8.0
+    # via sentence-transformers
+scipy==1.16.3
+    # via scikit-learn
+    # via sentence-transformers
+sentence-transformers==5.2.0
+    # via legal-rag-system
+shellingham==1.5.4
+    # via typer
+six==1.17.0
+    # via kubernetes
+    # via posthog
+    # via python-dateutil
+smmap==5.0.2
+    # via gitdb
+sniffio==1.3.1
+    # via google-genai
+sqlalchemy==2.0.45
+    # via langchain-classic
+    # via langchain-community
+streamlit==1.52.2
+    # via legal-rag-system
+    # via streamlit-image-coordinates
+streamlit-image-coordinates==0.4.0
+    # via legal-rag-system
+sympy==1.14.0
+    # via onnxruntime
+    # via torch
+tenacity==9.1.2
+    # via chromadb
+    # via google-genai
+    # via langchain-community
+    # via langchain-core
+    # via streamlit
+threadpoolctl==3.6.0
+    # via scikit-learn
+tokenizers==0.22.1
+    # via chromadb
+    # via langchain-huggingface
+    # via transformers
+toml==0.10.2
+    # via streamlit
+torch==2.2.2
+    # via sentence-transformers
+tornado==6.5.4
+    # via streamlit
+tqdm==4.67.1
+    # via chromadb
+    # via huggingface-hub
+    # via sentence-transformers
+    # via transformers
+transformers==4.57.3
+    # via sentence-transformers
+typer==0.21.0
+    # via chromadb
+typing-extensions==4.15.0
+    # via aiosignal
+    # via altair
+    # via anyio
+    # via chromadb
+    # via google-genai
+    # via grpcio
+    # via huggingface-hub
+    # via langchain-core
+    # via opentelemetry-api
+    # via opentelemetry-exporter-otlp-proto-grpc
+    # via opentelemetry-sdk
+    # via opentelemetry-semantic-conventions
+    # via pydantic
+    # via pydantic-core
+    # via referencing
+    # via sentence-transformers
+    # via sqlalchemy
+    # via streamlit
+    # via torch
+    # via typer
+    # via typing-inspect
+    # via typing-inspection
+typing-inspect==0.9.0
+    # via dataclasses-json
+typing-inspection==0.4.2
+    # via pydantic
+    # via pydantic-settings
+tzdata==2025.3
+    # via pandas
+urllib3==2.6.2
+    # via kubernetes
+    # via requests
+uuid-utils==0.12.0
+    # via langchain-core
+    # via langsmith
+uvicorn==0.40.0
+    # via chromadb
+uvloop==0.22.1
+    # via uvicorn
+watchfiles==1.1.1
+    # via uvicorn
+websocket-client==1.9.0
+    # via kubernetes
+websockets==15.0.1
+    # via google-genai
+    # via uvicorn
+xxhash==3.6.0
+    # via langgraph
+yarl==1.22.0
+    # via aiohttp
+zipp==3.23.0
+    # via importlib-metadata
+zstandard==0.25.0
+    # via langsmith
